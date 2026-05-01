@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <View
+        android:id="@+id/timerFill"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#4D90CAF9" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:id="@+id/inputContainer"
+            android:layout_width="280dp"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:layout_marginTop="20dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="24dp"
+            android:background="@drawable/box_outline_white">
+
+            <TextView
+                android:id="@+id/wordDisplay"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="36sp"
+                android:textStyle="bold"
+                android:textColor="#000000"
+                android:layout_marginBottom="24dp" />
+
+            <EditText
+                android:id="@+id/editInput"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:textSize="20sp"
+                android:textColor="#000000"
+                android:gravity="center"
+                android:background="@drawable/btn_keyboard"
+                android:padding="12dp"
+                android:inputType="text"
+                android:hint="" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/wordsLeftContainer"
+            android:layout_width="280dp"
+            android:layout_height="wrap_content"
+            android:layout_above="@id/inputContainer"
+            android:layout_centerHorizontal="true"
+            android:layout_marginBottom="8dp"
+            android:gravity="center"
+            android:padding="10dp"
+            android:background="@drawable/box_outline_white">
+
+            <TextView
+                android:id="@+id/wordsLeftDisplay"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Left: 30"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#000000" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/heartsContainer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_above="@id/wordsLeftContainer"
+            android:layout_centerHorizontal="true"
+            android:layout_marginBottom="12dp"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/heart1"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/heart_full"
+                android:layout_margin="4dp" />
+
+            <ImageView
+                android:id="@+id/heart2"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/heart_full"
+                android:layout_margin="4dp" />
+
+            <ImageView
+                android:id="@+id/heart3"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/heart_full"
+                android:layout_margin="4dp" />
+
+            <ImageView
+                android:id="@+id/heart4"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/heart_full"
+                android:layout_margin="4dp" />
+
+            <ImageView
+                android:id="@+id/heart5"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/heart_full"
+                android:layout_margin="4dp" />
+
+        </LinearLayout>
+
+    </RelativeLayout>
+
+</FrameLayout>

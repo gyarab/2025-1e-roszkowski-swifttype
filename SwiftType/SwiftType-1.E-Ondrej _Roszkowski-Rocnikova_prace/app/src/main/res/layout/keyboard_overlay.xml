@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#222222"
+    android:padding="8dp">
+
+    <!-- Labels -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="4dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/left_hand"
+            android:textColor="#4FC3F7"
+            android:textStyle="bold"
+            android:gravity="center" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/right_hand"
+            android:textColor="#FFB74D"
+            android:textStyle="bold"
+            android:gravity="center" />
+
+    </LinearLayout>
+
+    <!-- Row 1: Q W E R T | Y U I O P -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="4dp">
+
+        <TextView android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:text="Q" android:gravity="center" android:textColor="#FFFFFF" android:background="#4FC3F7" android:layout_margin="2dp" />
+        <TextView android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:text="W" android:gravity="center" android:textColor="#FFFFFF" android:background="#4FC3F7" android:layout_margin="2dp" />
+        <TextView android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:text="E" android:gravity="center" android:textColor="#FFFFFF" android:background="#4FC3F7" android:layout_margin="2dp" />
+        <TextView android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:text="R" android:gravity="center" android:textColor="#FFFFFF" android:background="#4FC3F7" android:layout_margin="2dp" />
+        <TextView android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:text="T" android:gravity="center" android:textColor="#FFFFFF" android:background="#4FC3F7" android:layout_margin="2dp" />
+        <TextView android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:text="Y" android:gravity="center" android:textColor="#FFFFFF" android:background="#FFB74D" android:layout_margin="2dp" />
+        <TextView android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:text="U" android:gravity="center" android:textColor="#FFFFFF" android:background="#FFB74D" android:layout_margin="2dp" />
+        <TextView android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:text="I" android:gravity="center" android:textColor="#FFFFFF" android:background="#FFB74D" android:layout_margin="2dp" />
+        <TextView android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:text="O" android:gravity="center" android:textColor="#FFFFFF" android:background="#FFB74D" android:layout_margin="2dp" />
+        <TextView android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:text="P" android:gravity="center" android:textColor="#FFFFFF" android:background="#FFB74D" android:layout_margin="2dp" />
+
+    </LinearLayout>
+
+    <!-- Row 2: A S D F G | H J K L -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="4dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp">
+
+        <TextView android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:text="A" android:gravity="center" android:textColor="#FFFFFF" android:background="#4FC3F7" android:layout_margin="2dp" />
+        <TextView android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:text="S" android:gravity="center" android:textColor="#FFFFFF" android:background="#4FC3F7" android:layout_margin="2dp" />
+        <TextView android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:text="D" android:gravity="center" android:textColor="#FFFFFF" android:background="#4FC3F7" android:layout_margin="2dp" />
+        <TextView android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:text="F" android:gravity="center" android:textColor="#FFFFFF" android:background="#4FC3F7" android:layout_margin="2dp" />
+        <TextView android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:text="G" android:gravity="center" android:textColor="#FFFFFF" android:background="#4FC3F7" android:layout_margin="2dp" />
+        <TextView android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:text="H" android:gravity="center" android:textColor="#FFFFFF" android:background="#FFB74D" android:layout_margin="2dp" />
+        <TextView android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:text="J" android:gravity="center" android:textColor="#FFFFFF" android:background="#FFB74D" android:layout_margin="2dp" />
+        <TextView android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:text="K" android:gravity="center" android:textColor="#FFFFFF" android:background="#FFB74D" android:layout_margin="2dp" />
+        <TextView android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:text="L" android:gravity="center" android:textColor="#FFFFFF" android:background="#FFB74D" android:layout_margin="2dp" />
+
+    </LinearLayout>
+
+    <!-- Row 3: Z X C V B | N M -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingStart="32dp"
+        android:paddingEnd="32dp">
+
+        <TextView android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:text="Z" android:gravity="center" android:textColor="#FFFFFF" android:background="#4FC3F7" android:layout_margin="2dp" />
+        <TextView android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:text="X" android:gravity="center" android:textColor="#FFFFFF" android:background="#4FC3F7" android:layout_margin="2dp" />
+        <TextView android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:text="C" android:gravity="center" android:textColor="#FFFFFF" android:background="#4FC3F7" android:layout_margin="2dp" />
+        <TextView android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:text="V" android:gravity="center" android:textColor="#FFFFFF" android:background="#4FC3F7" android:layout_margin="2dp" />
+        <TextView android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:text="B" android:gravity="center" android:textColor="#FFFFFF" android:background="#4FC3F7" android:layout_margin="2dp" />
+        <TextView android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:text="N" android:gravity="center" android:textColor="#FFFFFF" android:background="#FFB74D" android:layout_margin="2dp" />
+        <TextView android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:text="M" android:gravity="center" android:textColor="#FFFFFF" android:background="#FFB74D" android:layout_margin="2dp" />
+
+    </LinearLayout>
+
+</LinearLayout>
